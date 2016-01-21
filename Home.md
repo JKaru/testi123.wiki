@@ -1,6 +1,6 @@
 Welcome to the testi123 wiki!
 
-[es](es)
+[Kisse](Kissen sivut :3)
 
 LOY LOY LOY
 LOY LOY LOY
