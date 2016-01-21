@@ -56,7 +56,7 @@ Sisällysluettelo ?
 
 ### Sidosryhmät (Stakeholders)
 
-![](https://www.lucidchart.com/documents/view/1db67ba8-f749-4321-a702-5ff51b1827c3)
+![](<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/1db67ba8-f749-4321-a702-5ff51b1827c3" id="zTvN5tttd9C~"></iframe></div>)
 
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
