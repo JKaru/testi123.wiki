@@ -4,8 +4,8 @@ Welcome to the testi123 wiki!
 [Koiruli](Koiruli)
 
 |eka|toka|kolam|
-|:--:|:--:|:--:|
-|:--:|:--:|:--:|
+|[Kisse](Kisse)|:--:|:--:|
+|[Koiruli](Koiruli)|:--:|:--:|
 |:--:|:--:|:--:|
 |:--:|:--:|:--:|
 |:--:|:--:|:--:|
