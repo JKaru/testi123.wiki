@@ -1,6 +1,6 @@
 Welcome to the testi123 wiki!
 
-[Koiren luo]
+[Kissen luo](Kissen sivut :3)
 
 LOY LOY LOY
 LOY LOY LOY
