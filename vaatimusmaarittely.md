@@ -1,4 +1,4 @@
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## PetCapsuleApp vaatimusmäärittely
 
 Dokumentin versionumero X.Y
 
@@ -55,6 +55,8 @@ Sisällysluettelo ?
 
 
 ### Sidosryhmät (Stakeholders)
+
+https://www.lucidchart.com/documents/view/1db67ba8-f749-4321-a702-5ff51b1827c3
 
 * https://en.wikipedia.org/wiki/Stakeholder_analysis
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
